@@ -1,0 +1,77 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f7f9fc;
+    color: #333;
+    line-height: 1.6;
+    padding: 2rem;
+    display: flex;
+    justify-content: center;
+  }
+  
+  main {
+    background: #fff;
+    max-width: 600px;
+    width: 100%;
+    padding: 2rem 3rem;
+    border-radius: 8px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  }
+  
+  h1 {
+    margin-bottom: 1.5rem;
+    font-weight: 700;
+    font-size: 2rem;
+    color: #007acc;
+    text-align: center;
+  }
+  
+  p {
+    margin-bottom: 1rem;
+    font-size: 1.1rem;
+  }
+  
+  a {
+    color: #007acc;
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.3s ease;
+  }
+  
+  a:hover {
+    color: #005f99;
+    text-decoration: underline;
+    cursor: pointer;
+  }
+  
+  code {
+    background-color: #eaeaea;
+    padding: 0.2rem 0.5rem;
+    border-radius: 4px;
+    font-family: 'Courier New', Courier, monospace;
+    user-select: all;
+  }
+  
+  /* Botão para copiar o hash */
+  .copy-btn {
+    background-color: #007acc;
+    border: none;
+    color: white;
+    padding: 0.3rem 0.8rem;
+    margin-left: 0.5rem;
+    border-radius: 4px;
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  
+  .copy-btn:hover {
+    background-color: #005f99;
+  }
+  
